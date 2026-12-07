@@ -3,6 +3,7 @@
 *.mov
 *.MOV
 *.TextGrid
-data/
+**/data/*
+!**/data/*.txt
 exp/
 mfcc/
