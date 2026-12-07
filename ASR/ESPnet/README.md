@@ -4,7 +4,7 @@ Zero-shot evaluation of Whisper large-v3 on DysOne, using ESPnet.
 
 ## Versions
 
-- ESPnet: commit 35c2e2b (19 Jan 2024)
+- ESPnet: 202310 (January 2024)
 - openai-whisper: 20231117 (`large` = large-v3)
 
 ## Data

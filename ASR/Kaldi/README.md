@@ -2,6 +2,10 @@
 
 TDNNF ASR, trained from scratch for each speaker and language, i.e., M01 Dutch, M01 English, M02 Dutch
 
+## Versions
+
+- Kaldi: 5.5 (July 2024)
+
 ## Folders
 
 - `M01Dutch/`: M01's Dutch speech
