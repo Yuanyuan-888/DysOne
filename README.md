@@ -20,6 +20,7 @@ Each folder has its own README file.
 
 The DysOne dataset is not included in this repository. It is available from 4TU.ResearchData under restricted access.
 The DOI will be added once the dataset has been reviewed and approved by the 4TU.ResearchData. 
+The train/validation/test splits used in the paper are provided with the DysOne dataset on 4TU.ResearchData, as lists of utterance IDs.
 
 ## Citation
 
