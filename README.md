@@ -2,6 +2,12 @@
 
 Code for the paper "DysOne: a Dutch dysarthric audiovisual dataset for personalised model development", which is under review. 
 
+## License
+
+The code in this repository is licensed under the MIT License. See [LICENSE](LICENSE).
+Files adapted from Kaldi (e.g., `local/score.sh`, `local/prepare_dict_dut.sh`) remain under the Apache License 2.0; their original copyright headers are retained.
+The DysOne dataset is not part of this repository. It is available from 4TU.ResearchData under restricted access, subject to an End User Licence Agreement.
+
 ## Structure
 
 - `DatasetProcessing/`: from the original recordings to utterance-level audio, video and Kaldi-format files
